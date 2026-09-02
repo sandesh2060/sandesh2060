@@ -1,29 +1,33 @@
-# <img src="https://api.iconify.design/lucide:user-round.svg?color=%238B949E" width="26" height="26" valign="middle"> About Me
+# <img src="https://api.iconify.design/lucide:user-round.svg?color=%238B949E" width="30" height="30" valign="middle"> About Me
 
 Hi, I'm **Sandesh Sharma**.
 
-**Computer Science Student · Full Stack Developer · Product Builder**
+### **Computer Science Student · Full Stack Developer · Product Builder**
 
 I build **real-world, scalable web applications** with a strong focus on clean architecture, security, performance, and intuitive user experiences.
 
-<img src="https://api.iconify.design/lucide:rocket.svg?color=%238B949E" width="18" height="18" valign="middle"> Currently building **SARVA** — a unified business platform connecting businesses, customers, staff, orders, billing, payments, inventory and analytics.
+<img src="https://api.iconify.design/lucide:rocket.svg?color=%238B949E" width="19" height="19" valign="middle"> Currently building **SARVA** — a unified business platform connecting businesses, customers, staff, orders, billing, payments, inventory and analytics.
 
-<img src="https://api.iconify.design/lucide:shopping-bag.svg?color=%238B949E" width="18" height="18" valign="middle"> Also building **JUMLAYA** — an organic e-commerce platform connecting authentic products from Jumla to customers.
+<img src="https://api.iconify.design/lucide:shopping-bag.svg?color=%238B949E" width="19" height="19" valign="middle"> Building **JUMLAYA** — an organic e-commerce platform connecting authentic products from Jumla to customers.
 
-<img src="https://api.iconify.design/lucide:code-2.svg?color=%238B949E" width="18" height="18" valign="middle"> Experienced with **JavaScript, React, Node.js, Express, MongoDB, REST APIs and real-time applications**.
+<img src="https://api.iconify.design/lucide:graduation-cap.svg?color=%238B949E" width="19" height="19" valign="middle"> Developed **Sacred Heart English School** — an institutional website designed to present academic programs, faculty, events, notices, gallery, admissions and school information in a modern digital experience.
 
-<img src="https://api.iconify.design/lucide:palette.svg?color=%238B949E" width="18" height="18" valign="middle"> Passionate about creating **clean, responsive, accessible and premium UI/UX**.
+<img src="https://api.iconify.design/lucide:code-2.svg?color=%238B949E" width="19" height="19" valign="middle"> Experienced with **JavaScript, React, Node.js, Express, MongoDB, REST APIs and real-time applications**.
 
-<img src="https://api.iconify.design/lucide:layers-3.svg?color=%238B949E" width="18" height="18" valign="middle"> Interested in **scalable architecture, system design, performance, security, real-time systems and SaaS products**.
+<img src="https://api.iconify.design/lucide:palette.svg?color=%238B949E" width="19" height="19" valign="middle"> Passionate about creating **clean, responsive, accessible and premium UI/UX**.
+
+<img src="https://api.iconify.design/lucide:layers-3.svg?color=%238B949E" width="19" height="19" valign="middle"> Interested in **scalable architecture, system design, performance, security, real-time systems and SaaS products**.
 
 
-## <img src="https://api.iconify.design/lucide:building-2.svg?color=%238B949E" width="23" height="23" valign="middle"> SARVA
+---
+
+# <img src="https://api.iconify.design/lucide:building-2.svg?color=%238B949E" width="28" height="28" valign="middle"> SARVA
 
 ### **One platform. Every business.**
 
 **SARVA** is a unified business management and customer experience platform designed to bring business operations into one connected ecosystem.
 
-**Platform focus**
+**Platform Focus**
 
 - **Venue Management**
 - **Table & Session Management**
@@ -40,16 +44,18 @@ I build **real-world, scalable web applications** with a strong focus on clean a
 
 **Website:** [sarva.cloud](https://sarva.cloud)
 
-**Nepali:** जहाँ हरेक व्यवसाय जोडिन्छ।
+**One platform. Every business.**
 
 
-## <img src="https://api.iconify.design/lucide:shopping-cart.svg?color=%238B949E" width="23" height="23" valign="middle"> JUMLAYA
+---
+
+# <img src="https://api.iconify.design/lucide:shopping-cart.svg?color=%238B949E" width="28" height="28" valign="middle"> JUMLAYA
 
 ### **FROM JUMLA to your door.**
 
 **JUMLAYA** is an organic e-commerce platform focused on connecting authentic products from Jumla with customers.
 
-**Platform focus**
+**Platform Focus**
 
 - **Product Discovery**
 - **Product Management**
@@ -60,10 +66,71 @@ I build **real-world, scalable web applications** with a strong focus on clean a
 - **Online Payments**
 - **Product Reviews**
 - **Secure REST APIs**
-- **Cloud-based Deployment**
+- **Cloud Deployment**
+
+**Website:** [JUMLAYA](https://jumlaya.vercel.app/)
 
 
-## <img src="https://api.iconify.design/lucide:wrench.svg?color=%238B949E" width="23" height="23" valign="middle"> Tech Stack
+---
+
+# <img src="https://api.iconify.design/lucide:graduation-cap.svg?color=%238B949E" width="28" height="28" valign="middle"> Sacred Heart English School
+
+### **Modern Digital Experience for an Educational Institution**
+
+A modern institutional website built for **Sacred Heart English School**, designed to provide students, parents, faculty and visitors with clear access to important school information.
+
+**Website:** [shes-six.vercel.app](https://shes-six.vercel.app/)
+
+### **Core Features**
+
+<img src="https://api.iconify.design/lucide:book-open.svg?color=%238B949E" width="18" height="18" valign="middle"> **Academics**  
+Academic programs, curriculum information, grade levels, subjects and educational programs.
+
+<img src="https://api.iconify.design/lucide:users-round.svg?color=%238B949E" width="18" height="18" valign="middle"> **Faculty & Staff**  
+Dedicated faculty information and institutional staff profiles.
+
+<img src="https://api.iconify.design/lucide:image.svg?color=%238B949E" width="18" height="18" valign="middle"> **Gallery**  
+A visual showcase for school activities, campus life, programs and events.
+
+<img src="https://api.iconify.design/lucide:calendar-days.svg?color=%238B949E" width="18" height="18" valign="middle"> **Events**  
+School events, activities, programs and important upcoming dates.
+
+<img src="https://api.iconify.design/lucide:megaphone.svg?color=%238B949E" width="18" height="18" valign="middle"> **Notices & Announcements**  
+Important institutional announcements and information for students and parents.
+
+<img src="https://api.iconify.design/lucide:clipboard-list.svg?color=%238B949E" width="18" height="18" valign="middle"> **Admissions**  
+Admission information and clear access to the enrollment process.
+
+<img src="https://api.iconify.design/lucide:info.svg?color=%238B949E" width="18" height="18" valign="middle"> **School Information**  
+Institutional information, programs, facilities and educational approach.
+
+<img src="https://api.iconify.design/lucide:phone.svg?color=%238B949E" width="18" height="18" valign="middle"> **Contact & Enquiries**  
+Contact information and communication channels for students, parents and visitors.
+
+### **Education Platform Scope**
+
+**Basic School · Secondary School · College Information**
+
+The platform can present:
+
+- **School Information**
+- **College Information**
+- **Academic Programs**
+- **Curriculum & Subjects**
+- **Faculty & Staff**
+- **School / Campus Photos**
+- **Events & Activities**
+- **Notices & Announcements**
+- **Admissions**
+- **Facilities**
+- **Contact Information**
+- **Institutional Information**
+
+
+---
+
+
+# <img src="https://api.iconify.design/lucide:wrench.svg?color=%238B949E" width="28" height="28" valign="middle"> Tech Stack
 
 ### Frontend
 
@@ -110,13 +177,17 @@ I build **real-world, scalable web applications** with a strong focus on clean a
 ![Insomnia](https://img.shields.io/badge/Insomnia-4000BF?style=for-the-badge&logo=insomnia&logoColor=white)
 
 
-## <img src="https://api.iconify.design/lucide:target.svg?color=%238B949E" width="23" height="23" valign="middle"> Current Focus
+---
+
+# <img src="https://api.iconify.design/lucide:target.svg?color=%238B949E" width="28" height="28" valign="middle"> Current Focus
 
 **Full Stack & Product Engineering**
 
-**SARVA** — Business Management Platform
+**SARVA — Business Management Platform**
 
-**JUMLAYA** — Organic E-commerce Platform
+**JUMLAYA — Organic E-commerce Platform**
+
+**Sacred Heart English School — Educational Platform**
 
 **Secure Authentication & Authorization**
 
@@ -129,22 +200,9 @@ I build **real-world, scalable web applications** with a strong focus on clean a
 **Cloud Deployment & Production-ready Systems**
 
 
-## <img src="https://api.iconify.design/lucide:cpu.svg?color=%238B949E" width="23" height="23" valign="middle"> Engineering Interests
+---
 
-- **Full Stack Development**
-- **Software Architecture**
-- **System Design**
-- **RESTful API Design**
-- **Authentication & Authorization**
-- **Real-time Applications**
-- **Database Design & Optimization**
-- **Performance Engineering**
-- **SaaS Product Development**
-- **Cloud Deployment**
-- **UI/UX Engineering**
-
-
-## <img src="https://api.iconify.design/lucide:bar-chart-3.svg?color=%238B949E" width="23" height="23" valign="middle"> GitHub Stats
+# <img src="https://api.iconify.design/lucide:bar-chart-3.svg?color=%238B949E" width="28" height="28" valign="middle"> GitHub Stats
 
 ![](https://github-readme-stats.vercel.app/api?username=sandesh2060&theme=dark&hide_border=true&include_all_commits=true&count_private=true&show_icons=true)
 
@@ -153,34 +211,20 @@ I build **real-world, scalable web applications** with a strong focus on clean a
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=sandesh2060&theme=dark&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
 
 
-## <img src="https://api.iconify.design/lucide:trophy.svg?color=%238B949E" width="23" height="23" valign="middle"> GitHub Trophies
+---
 
-![](https://github-profile-trophy.vercel.app/?username=sandesh2060&theme=darkhub&no-frame=true&no-bg=true&margin-w=6)
+# <img src="https://api.iconify.design/lucide:globe-2.svg?color=%238B949E" width="28" height="28" valign="middle"> Projects
 
-
-## <img src="https://api.iconify.design/lucide:activity.svg?color=%238B949E" width="23" height="23" valign="middle"> Contribution Graph
-
-![](https://github-readme-activity-graph.vercel.app/graph?username=sandesh2060&theme=github-dark&hide_border=true)
-
-
-## <img src="https://api.iconify.design/lucide:globe-2.svg?color=%238B949E" width="23" height="23" valign="middle"> Connect With Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sandesh-sharma-2060c1224/)
-
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/_sandesh_lamichhane_25/)
-
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/sharmasandesh25)
-
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@SANDESHLAMICHHANE66)
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sandesh2060)
-
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sharmasandesh66@gmail.com)
+| Project | Description | Link |
+|---|---|---|
+| **SARVA** | Business management & customer experience platform | [sarva.cloud](https://sarva.cloud) |
+| **JUMLAYA** | Organic e-commerce platform | [Visit](https://jumlaya.vercel.app/) |
+| **Sacred Heart English School** | School & college information platform | [Visit](https://shes-six.vercel.app/) |
 
 
 ---
 
-## <img src="https://api.iconify.design/lucide:quote.svg?color=%238B949E" width="23" height="23" valign="middle"> Developer Philosophy
+# <img src="https://api.iconify.design/lucide:quote.svg?color=%238B949E" width="28" height="28" valign="middle"> Developer Philosophy
 
 > **Build real products. Solve real problems. Keep improving.**
 
@@ -188,7 +232,7 @@ I build **real-world, scalable web applications** with a strong focus on clean a
 
 **Building from Nepal for the world.**
 
-**SARVA · JUMLAYA · Software · Innovation**
+**SARVA · JUMLAYA · Education · Software · Innovation**
 
 </p>
 
@@ -198,6 +242,10 @@ I build **real-world, scalable web applications** with a strong focus on clean a
 
 <a href="https://sarva.cloud">
 <img src="https://img.shields.io/badge/SARVA-sarva.cloud-111827?style=for-the-badge" />
+</a>
+
+<a href="https://shes-six.vercel.app/">
+<img src="https://img.shields.io/badge/Sacred_Heart_English_School-Visit%20Website-111827?style=for-the-badge" />
 </a>
 
 </p>
